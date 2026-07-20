@@ -1,0 +1,3 @@
+[submodule "yolo_workspace/.claude/skills"]
+	path = yolo_workspace/.claude/skills
+	url = https://github.com/RYO0115/my-claude-skills.git
