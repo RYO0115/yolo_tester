@@ -10,3 +10,17 @@ services:
     security_opt:
       - seccomp:unconfined
     tty: true
+
+  # YOLO (Ultralytics) チュートリアル用サービス
+  yolo:
+    build:
+      context: .
+      dockerfile: docker/yolo/Dockerfile
+    container_name: yolo_tutorial
+    volumes:
+      # workspace をマウント。yolo_tutorial 以下でステップを実行する
+      - ./workspace:/workspace
+    working_dir: /workspace/yolo_tutorial
+    # 学習でメモリを使うので共有メモリを拡張(DataLoader 対策)
+    shm_size: "2gb"
+    tty: true

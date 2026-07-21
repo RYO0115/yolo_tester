@@ -1,0 +1,16 @@
+# ビルド生成物
+build/
+*.o
+
+# モデルの重み(export_model.py で生成)
+*.pt
+*.onnx
+
+# ダウンロードしたサンプルデータ・出力
+data/*.jpg
+data/*.mp4
+**/result.jpg
+**/output.mp4
+
+# ultralytics のキャッシュ/設定
+.ultralytics/
