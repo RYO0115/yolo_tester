@@ -76,6 +76,10 @@ RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu 
         torch torchvision \
     && pip install --no-cache-dir ultralytics onnx onnxslim onnxruntime
 
+# step04(データ収集)で YouTube 動画からフレームを切り抜くのに使う。
+# 動画のダウンロードは ffmpeg(すでに導入済み)と yt-dlp で行う。
+RUN pip install --no-cache-dir yt-dlp
+
 # ultralytics のキャッシュ/設定をワークスペース内に固定
 ENV YOLO_CONFIG_DIR=/workspace/.ultralytics
 

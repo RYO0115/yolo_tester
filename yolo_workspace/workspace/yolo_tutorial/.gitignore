@@ -14,3 +14,9 @@ data/*.mp4
 
 # ultralytics のキャッシュ/設定
 .ultralytics/
+
+# 後半(自作検出器)で生成される大きなデータ
+step04_collect_data/raw_images/
+step06_prepare_dataset/raw/
+step06_prepare_dataset/dataset/
+*.zip

@@ -14,7 +14,7 @@ cmake --build build
 ## 期待する出力
 
 ```
-OpenCV バージョン : 4.6.0
+OpenCV バージョン : 4.9.0
 dnn モジュール    : 利用可能
 ...
 環境確認 OK。...
